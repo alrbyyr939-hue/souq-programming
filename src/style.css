@@ -1,0 +1,51 @@
+:root{--bg:#eef2f6;--card:#fff;--tx:#0e1b2c;--mut:#5d6b7e;--pri:#0b6e6e;--pt:#fff;--acc:#d98a00;--bd:#d9e0e8;--chip:#e0e8ef}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1119;--card:#131c28;--tx:#e8eef5;--mut:#93a1b3;--pri:#3cc2b8;--pt:#06201f;--acc:#f2b13c;--bd:#233144;--chip:#1c2a3b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.6;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+#root{max-width:720px;margin-inline:auto}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 14px 8px;border-bottom:1px solid var(--bd)}
+.row{display:flex;align-items:center;gap:8px}
+.logo{font-weight:700;font-size:20px;flex:1}
+.logo small{display:block;font-size:12px;font-weight:400;color:var(--mut)}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px}
+.ib{background:var(--chip);color:var(--tx);padding:8px 12px;position:relative}
+.badge{position:absolute;top:-6px;inset-inline-start:-6px;background:var(--acc);color:#111;border-radius:99px;font-size:11px;min-width:18px;height:18px;line-height:18px;text-align:center;font-weight:700}
+input,select,textarea{font:inherit;width:100%;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx)}
+.search{margin-top:10px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px}
+.chip{background:var(--chip);color:var(--tx);padding:6px 14px;white-space:nowrap;border-radius:99px}
+.chip.on{background:var(--pri);color:var(--pt)}
+main{padding:12px 14px 90px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.ico{font-size:30px}
+.kind{font-size:12px;color:var(--pri);font-weight:500}
+.card h3{margin:0;font-size:16px}
+.card p{margin:0;color:var(--mut);font-size:13px;flex:1}
+.by{font-size:12px;color:var(--mut)}
+.price{font-weight:700;color:var(--acc);font-size:17px}
+.btn{background:var(--pri);color:var(--pt);padding:10px 14px;font-weight:500;width:100%}
+.btn.alt{background:var(--chip);color:var(--tx)}
+.btn:disabled{opacity:.6}
+.empty{text-align:center;color:var(--mut);padding:40px 10px;grid-column:1/-1}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;z-index:20;align-items:flex-end;justify-content:center}
+.sheet{background:var(--bg);width:100%;max-width:720px;max-height:88%;overflow-y:auto;border-radius:18px 18px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+.sheet h2{margin:0 0 10px;font-size:18px}
+label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+.ci{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd)}
+.ci b{flex:1;font-size:14px}
+.q button{background:var(--chip);color:var(--tx);width:28px;height:28px}
+.tot{display:flex;justify-content:space-between;font-weight:700;padding:12px 0}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));inset-inline:0;margin:auto;width:max-content;max-width:90%;background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:30}
+.err{color:#d33;font-size:13px;min-height:18px}
+.warn{background:var(--acc);color:#111;padding:10px 14px;font-size:13px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rb{background:var(--card);border:2px solid var(--bd);color:var(--tx);padding:14px 8px;border-radius:12px;text-align:center;line-height:1.5}
+.rb small{display:block;color:var(--mut);font-size:12px}
+.rb.on{border-color:var(--pri);background:var(--chip)}
+.post img,.post video{width:100%;border-radius:10px;background:#000}
+.vid{display:block;background:var(--chip);color:var(--tx);border-radius:10px;padding:22px 10px;text-align:center;text-decoration:none;font-weight:500}
+.ad{text-decoration:none;color:var(--tx);border-style:dashed}
+.adtag{font-size:11px;color:var(--mut)}
+.link{background:none;color:var(--pri);padding:8px 0;width:100%;text-align:center}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
